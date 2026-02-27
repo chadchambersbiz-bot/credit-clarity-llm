@@ -1,0 +1,14 @@
+[
+  {
+    "id": "POLICY_1",
+    "text": "Applicants with credit score below 580 are high risk."
+  },
+  {
+    "id": "POLICY_2",
+    "text": "Debt-to-income ratio above 45% increases default risk."
+  },
+  {
+    "id": "POLICY_3",
+    "text": "Stable employment for 2+ years lowers risk classification."
+  }
+]
